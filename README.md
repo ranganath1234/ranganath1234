@@ -1,6 +1,6 @@
 ### Hi, I'm Ranganath 👋
 
-Full-stack developer in Bengaluru. I co-founded and built **[CampusProjects.tech](https://www.campusprojects.tech)** end to end, a live e-commerce platform where students buy ready-to-run engineering projects. It is profitable with real paying customers.
+Full-stack developer in Bengaluru. As a freelance project (Jan–Nov 2026), I co-founded and built **[CampusProjects.tech](https://www.campusprojects.tech)** end to end, a live e-commerce platform where students buy ready-to-run engineering projects. It is profitable with real paying customers.
 
 **What I've built there**
 - Django REST Framework APIs on PostgreSQL (Supabase): catalog, orders, referral rewards, with OpenAPI docs
@@ -26,4 +26,4 @@ Full-stack developer in Bengaluru. I co-founded and built **[CampusProjects.tech
 
 **Open to** Full-Stack, Backend and Software Developer roles in Bengaluru or remote. Immediate joiner.
 
-📫 ranganathmukkundi@gmail.com · 🌐 [Portfolio](https://ranganath1234.github.io/portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/ranganath-m/)
+📫 ranganathmukkundi@gmail.com · 🌐 [Portfolio](https://ranganath1234.github.io/portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/ranganath-m/) · 🐦 [X](https://x.com/Ranganath_m_) · 🧩 [LeetCode](https://leetcode.com/u/ranganath_m/)
